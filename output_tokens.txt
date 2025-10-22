@@ -1,0 +1,7 @@
+x -> Identifier
++ -> Operator
+6 -> Number
+- -> Operator
+3 -> Number
+= -> Operator
+4 -> Number
